@@ -1,0 +1,39 @@
+# Build Folders
+bin/
+obj/
+
+# User-Specific Files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# Test Results
+TestResults/
+
+# Configuration Files
+appsettings.Development.json
+
+# Temporary Files
+*.tmp
+*.temp
+~$*
+
+# Backup Files
+*.bak
+*.old
+*.orig
+
+# IDE Specific
+.idea/
+*.iml
+
+# Dotnet Specific
+*.vs/
+*.nuget/
